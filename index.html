@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PLEDS Presentation v3</title>
+  <style>
+    :root { --bg:#fff; --text:#111827; --muted:#6b7280; --line:#d1d5db; --navy:#153a5b; --blue:#2563eb; --red:#dc2626; --green:#15803d; --soft:#f7f8fa; --shadow:0 10px 28px rgba(15,23,42,.08);}    
+    *{box-sizing:border-box}
+    body{margin:0;background:#e5e7eb;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",Arial,sans-serif;color:var(--text)}
+    .deck{width:1280px;margin:24px auto 80px}
+    .slide{width:1280px;height:720px;background:var(--bg);margin:0 auto 28px;padding:56px 72px;position:relative;box-shadow:var(--shadow);overflow:hidden}
+    .eyebrow{font-size:13px;font-weight:800;letter-spacing:.08em;color:var(--blue);text-transform:uppercase;margin-bottom:14px}
+    h1,h2{margin:0;color:var(--navy);font-weight:820;line-height:1.1}
+    h1{font-size:54px;max-width:1000px} h2{font-size:42px;max-width:1060px}
+    .divider{width:84px;height:4px;background:var(--navy);border-radius:3px;margin:22px 0 28px}
+    .message{font-size:34px;line-height:1.3;font-weight:760;color:var(--navy);max-width:1020px}
+    .sub{font-size:20px;line-height:1.5;color:var(--muted);max-width:980px;margin-top:14px}
+    .footer{position:absolute;left:72px;right:72px;bottom:24px;display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px;color:var(--muted);font-size:14px}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.four{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}.soft{background:var(--soft)}
+    .card h3{margin:0 0 8px;font-size:22px;color:var(--navy)} .card p,.card li{font-size:20px;line-height:1.5;color:#374151}
+    ul{margin:0;padding-left:22px}.mini{font-size:18px;line-height:1.55;color:#4b5563}
+    .big{font-size:72px;font-weight:850;color:var(--navy);line-height:1}.tag{display:inline-block;padding:6px 10px;border-radius:999px;font-size:13px;font-weight:800;margin-right:8px}.blue{background:#dbeafe;color:#1d4ed8}.green{background:#dcfce7;color:#166534}.red{background:#fee2e2;color:#b91c1c}.amber{background:#fef3c7;color:#92400e}
+    .quote{border-left:5px solid var(--blue);padding-left:16px;font-size:30px;line-height:1.4;color:var(--navy);font-weight:760}
+    .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.box{border:1px solid var(--line);border-radius:12px;padding:16px;min-height:120px}.box .k{font-size:15px;color:var(--muted);text-transform:uppercase}.box .v{font-size:24px;font-weight:800;color:var(--navy);margin-top:6px}.box .d{font-size:17px;line-height:1.5;color:#374151;margin-top:8px}
+    .center{display:flex;align-items:center;justify-content:center;text-align:center;height:500px}
+    .hero-quote{font-size:44px;line-height:1.25;font-weight:800;color:var(--navy);max-width:980px}
+    .matrix{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{border:1px solid var(--line);border-radius:12px;padding:20px}.bad{background:#fff7f7;border-top:4px solid var(--red)}.good{background:#f4fbf6;border-top:4px solid var(--green)}
+  </style>
+</head>
+<body>
+<div class="deck">
+
+<section class="slide">
+  <div class="eyebrow">PLEDS | SHORT MESSAGE VERSION</div>
+  <h1>투자는 정보의 문제가 아니라 <br>판단 구조의 문제입니다</h1>
+  <div class="divider"></div>
+  <div class="message">PLEDS는 AI로 종목을 찍는 시스템이 아니라, 투자 판단을 구조화하는 시스템입니다.</div>
+  <div class="sub">중급자 직장인 투자자를 위한 practical deck</div>
+  <div class="footer"><span>PLEDS presentation | concise version</span><span>1</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">THE CORE PROBLEM</div>
+  <h2>좋은 기업을 찾는 것과 지금 사도 되는 기업을 찾는 것은 다릅니다</h2>
+  <div class="divider"></div>
+  <div class="two">
+    <div class="card bad">
+      <h3>투자자가 자주 하는 점프</h3>
+      <p>좋은 회사 → 좋은 주식 → 지금 매수</p>
+    </div>
+    <div class="card good">
+      <h3>PLEDS가 강제하는 분리</h3>
+      <p>좋은 회사 / 좋은 가격 / 좋은 포지션 / 좋은 타이밍</p>
+    </div>
+  </div>
+  <div class="footer"><span>Business quality is not the same as actionability</span><span>2</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">WHY PEOPLE FAIL</div>
+  <div class="center">
+    <div>
+      <div class="hero-quote">많은 투자 실수는 <br>무엇을 몰라서가 아니라 <br>무엇을 먼저 봐야 하는지 몰라서 생깁니다</div>
+      <div class="sub" style="margin-top:22px">뉴스 과잉 · 확증편향 · 기준 없는 진입 · 기준 없는 손절</div>
+    </div>
+  </div>
+  <div class="footer"><span>Sequence matters as much as information</span><span>3</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">SYSTEM LOGIC</div>
+  <h2>PLEDS는 한 종목을 한 번에 보지 않고, 여러 질문으로 쪼개서 봅니다</h2>
+  <div class="divider"></div>
+  <div class="flow">
+    <div class="box"><div class="k">1</div><div class="v">Business</div><div class="d">왜 이길 수 있는가</div></div>
+    <div class="box"><div class="k">2</div><div class="v">Numbers</div><div class="d">숫자가 뒷받침하는가</div></div>
+    <div class="box"><div class="k">3</div><div class="v">Valuation</div><div class="d">지금 가격이 매력적인가</div></div>
+    <div class="box"><div class="k">4</div><div class="v">Risk</div><div class="d">무엇이 틀릴 수 있는가</div></div>
+  </div>
+  <div class="footer"><span>Decompose first, conclude later</span><span>4</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">ROLES</div>
+  <h2>한 명의 의견보다, 여러 역할의 검토 구조가 더 강합니다</h2>
+  <div class="divider"></div>
+  <div class="four">
+    <div class="card"><h3>Analyst</h3><p>정리</p></div>
+    <div class="card"><h3>Critic</h3><p>반박</p></div>
+    <div class="card"><h3>Hunter</h3><p>누락 탐색</p></div>
+    <div class="card"><h3>Allocator</h3><p>행동 전환</p></div>
+  </div>
+  <div class="quote" style="margin-top:28px">PLEDS는 AI 투자 비서보다 작은 투자 심의위원회에 가깝습니다.</div>
+  <div class="footer"><span>Multiple roles reduce single-view bias</span><span>5</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">WHAT MAKES IT REAL</div>
+  <h2>PLEDS의 핵심은 분석이 아니라 행동 기준입니다</h2>
+  <div class="divider"></div>
+  <div class="three">
+    <div class="card"><h3>Entry</h3><p>언제 살 것인가</p></div>
+    <div class="card"><h3>Upside</h3><p>어디까지 볼 것인가</p></div>
+    <div class="card"><h3>Kill</h3><p>언제 틀렸다고 볼 것인가</p></div>
+  </div>
+  <div class="footer"><span>The output is an action card, not a report</span><span>6</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">CONVICTION</div>
+  <h2>모든 아이디어를 같은 확신으로 다루지 않는 것도 시스템의 일부입니다</h2>
+  <div class="divider"></div>
+  <div class="two">
+    <div class="card soft"><div class="big">WATCH</div><p class="mini">좋지만 아직 안 산다</p></div>
+    <div class="card soft"><div class="big">BUY</div><p class="mini">근거와 가격이 맞을 때만 산다</p></div>
+  </div>
+  <div class="sub">좋아 보인다고 바로 매수하지 않고, 확신 수준에 맞게 행동합니다.</div>
+  <div class="footer"><span>Conviction should scale with evidence</span><span>7</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">KILL CRITERIA</div>
+  <div class="center">
+    <div>
+      <div class="hero-quote">좋은 투자자는 <br>왜 살지뿐 아니라 <br>언제 틀렸다고 인정할지도 미리 정합니다</div>
+      <div class="sub" style="margin-top:22px">PLEDS는 손절을 감정이 아니라 사전 규칙으로 다루게 만듭니다</div>
+    </div>
+  </div>
+  <div class="footer"><span>Pre-commitment is a major source of discipline</span><span>8</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">FOR BUSY INVESTORS</div>
+  <h2>직장인 투자자에게 필요한 것은 더 많은 정보가 아니라 더 나은 판단 순서입니다</h2>
+  <div class="divider"></div>
+  <div class="three">
+    <div class="card"><h3>Quick check</h3><p>볼 가치가 있는가</p></div>
+    <div class="card"><h3>Deep review</h3><p>사도 되는가</p></div>
+    <div class="card"><h3>Monitor</h3><p>계속 유효한가</p></div>
+  </div>
+  <div class="footer"><span>PLEDS is modular and realistic for people with full-time jobs</span><span>9</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">BEHAVIORAL IMPACT</div>
+  <h2>PLEDS가 실제로 바꾸는 것은 예측보다 행동입니다</h2>
+  <div class="divider"></div>
+  <div class="matrix">
+    <div class="panel bad">
+      <h3>Without PLEDS</h3>
+      <p>충동 매수, 사후 합리화, 기준 없는 보유</p>
+    </div>
+    <div class="panel good">
+      <h3>With PLEDS</h3>
+      <p>명확한 Entry, 명확한 Kill, 복기 가능한 판단</p>
+    </div>
+  </div>
+  <div class="footer"><span>The edge is behavioral clarity</span><span>10</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">LIMITATION</div>
+  <h2>물론 PLEDS도 만능은 아닙니다</h2>
+  <div class="divider"></div>
+  <div class="three">
+    <div class="card"><h3>AI 한계</h3><p>팩트 오류 가능성</p></div>
+    <div class="card"><h3>시장 한계</h3><p>미래는 불확실</p></div>
+    <div class="card"><h3>책임</h3><p>최종 판단은 사람</p></div>
+  </div>
+  <div class="footer"><span>Better process does not mean guaranteed returns</span><span>11</span></div>
+</section>
+
+<section class="slide">
+  <div class="eyebrow">TAKEAWAY</div>
+  <div class="center">
+    <div>
+      <div class="hero-quote">PLEDS는 <br>투자 아이디어를 <br>자본 배분 가능한 판단으로 바꾸는 시스템입니다</div>
+      <div class="sub" style="margin-top:22px">더 나은 투자는 더 많은 정보보다 더 나은 판단 구조에서 나옵니다</div>
+    </div>
+  </div>
+  <div class="footer"><span>PLEDS | concise closing</span><span>12</span></div>
+</section>
+
+</div>
+</body>
+</html>
